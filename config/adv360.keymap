@@ -46,11 +46,11 @@
 
         layer_win {
             bindings = <
-&trans  &trans  &trans            &trans  &trans  &trans  &kp LA(A)                                                                           &lt (4) LC(Z)      &trans  &trans  &trans  &trans  &trans  &trans
-&trans  &trans  &trans            &trans  &trans  &trans  &trans                                                                              &mt (LCTRL) LC(C)  &trans  &trans  &trans  &trans  &trans  &trans
-&trans  &trans  &trans            &trans  &trans  &trans  &trans     &trans  &kp LEFT_GUI      &mt (LS(LEFT_GUI)) LC(TAB)  &mt (RCTRL) LC(V)  &trans             &trans  &trans  &trans  &trans  &trans  &trans
-&trans  &trans  &trans            &trans  &trans  &trans                     &trans            &trans                                                            &trans  &trans  &trans  &trans  &trans  &trans
-&trans  &trans  &mt LEFT_ALT END  &trans  &trans          &trans     &trans  &trans            &trans                      &trans             &trans                     &trans  &trans  &trans  &trans  &mt (LEFT_ALT) LS(LG(S))
+&trans  &trans  &trans            &trans  &trans  &trans  &kp LA(A)                                                                           &lt (4) LC(Z)         &trans  &trans  &trans  &trans  &trans  &trans
+&trans  &trans  &trans            &trans  &trans  &trans  &trans                                                                              &mt (LEFT_ALT) LC(C)  &trans  &trans  &trans  &trans  &trans  &trans
+&trans  &trans  &trans            &trans  &trans  &trans  &trans     &trans  &kp LEFT_GUI      &mt (LS(LEFT_GUI)) LA(TAB)  &mt (RCTRL) LC(V)  &trans                &trans  &trans  &trans  &trans  &trans  &trans
+&trans  &trans  &trans            &trans  &trans  &trans                     &trans            &trans                                                               &trans  &trans  &trans  &trans  &trans  &trans
+&trans  &trans  &mt LEFT_ALT END  &trans  &trans          &trans     &trans  &trans            &trans                      &trans             &trans                        &trans  &trans  &trans  &trans  &mt (LEFT_ALT) LS(LG(S))
             >;
         };
 
