@@ -37,7 +37,7 @@
         default_layer {
             bindings = <
 &kp EQUAL  &kp N1          &kp N2            &kp N3    &kp N4     &kp N5  &kp LS(LG(A))                                                                               &lt (4) LG(Z)      &kp N6  &kp N7    &kp N8     &kp N9    &kp N0    &kp MINUS
-&kp TAB    &kp Q           &kp W             &kp E     &kp R      &kp T   &kp C_MUTE                                                                                  &mt (LCTRL) LG(C)  &kp Y   &kp U     &kp I      &kp O     &kp P     &kp BSLH
+&kp TAB    &kp Q           &kp W             &kp E     &kp R      &kp T   &kp C_MUTE                                                                                  &mt (LG(X)) LG(C)  &kp Y   &kp U     &kp I      &kp O     &kp P     &kp BSLH
 &kp ESC    &kp A           &kp S             &kp D     &kp F      &kp G   &caps_word     &kp LCTRL  &kp LC(LEFT_ALT)      &mt LC(LEFT_ALT) TAB  &mt (LEFT_GUI) LG(V)  &kp GRAVE          &kp H   &kp J     &kp K      &kp L     &kp SEMI  &kp SQT
 &kp LSHFT  &kp Z           &kp X             &kp C     &kp V      &kp B                             &kp C_VOL_UP          &kp PG_UP                                                      &kp N   &kp M     &kp COMMA  &kp DOT   &kp FSLH  &kp RSHFT
 &mo 3      &mt LCTRL HOME  &mt LEFT_GUI END  &kp LEFT  &kp RIGHT          &kp SPACE      &kp DEL    &kp C_VOL_DN          &kp PG_DN             &kp BACKSPACE         &kp ENTER                  &kp DOWN  &kp UP     &kp LBKT  &kp RBKT  &mt (LEFT_ALT) LS(LG(NUMBER_5))
@@ -46,11 +46,11 @@
 
         layer_win {
             bindings = <
-&trans  &trans  &trans            &trans  &trans  &trans  &kp LA(A)                                                                           &lt (4) LC(Z)         &trans  &trans  &trans  &trans  &trans  &trans
-&trans  &trans  &trans            &trans  &trans  &trans  &trans                                                                              &mt (LEFT_ALT) LC(C)  &trans  &trans  &trans  &trans  &trans  &trans
-&trans  &trans  &trans            &trans  &trans  &trans  &trans     &trans  &kp LEFT_GUI      &mt (LS(LEFT_GUI)) LA(TAB)  &mt (RCTRL) LC(V)  &trans                &trans  &trans  &trans  &trans  &trans  &trans
-&trans  &trans  &trans            &trans  &trans  &trans                     &trans            &trans                                                               &trans  &trans  &trans  &trans  &trans  &trans
-&trans  &trans  &mt LEFT_ALT END  &trans  &trans          &trans     &trans  &trans            &trans                      &trans             &trans                        &trans  &trans  &trans  &trans  &mt (LEFT_ALT) LS(LG(S))
+&trans  &trans  &trans            &trans  &trans  &trans  &kp LA(A)                                                                           &lt (4) LC(Z)      &trans  &trans  &trans  &trans  &trans  &trans
+&trans  &trans  &trans            &trans  &trans  &trans  &trans                                                                              &mt (LC(X)) LC(C)  &trans  &trans  &trans  &trans  &trans  &trans
+&trans  &trans  &trans            &trans  &trans  &trans  &trans     &trans  &kp LEFT_GUI      &mt (LS(LEFT_GUI)) LA(TAB)  &mt (RCTRL) LC(V)  &trans             &trans  &trans  &trans  &trans  &trans  &trans
+&trans  &trans  &trans            &trans  &trans  &trans                     &trans            &trans                                                            &trans  &trans  &trans  &trans  &trans  &trans
+&trans  &trans  &mt LEFT_ALT END  &trans  &trans          &trans     &trans  &trans            &trans                      &trans             &trans                     &trans  &trans  &trans  &trans  &mt (LEFT_ALT) LS(LG(S))
             >;
         };
 
